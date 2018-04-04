@@ -1,3 +1,3 @@
 - [Home](https://github.com/QuintD/Numbers/wiki)
-- [Comparison Sorting Algorithms]()
+- [Comparison]()
   - [Selection Sort](https://github.com/QuintD/Numbers/wiki/Selection-Sort)
